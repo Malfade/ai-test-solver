@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Runtime logs, PIDs & temporary audio
+agent.log
+agent.pid
+*.log
+*.pid
+*.wav
+
+# IDE
+.vscode/
+.idea/
